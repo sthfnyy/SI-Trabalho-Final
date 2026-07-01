@@ -1,0 +1,15 @@
+{
+    "descricao": "Protótipo de alerta pedagógico para risco de baixo desempenho em Física.",
+    "entrada_necessaria": [
+        "FINTEST1"
+    ],
+    "escala_entrada": "0 a 100 (mesma escala do SPHERE dataset). Se a escola usa 0-10, multiplique por 10.",
+    "saida": "Probabilidade estimada de baixo desempenho final",
+    "classe_positiva": "baixo_desempenho",
+    "regra_classe": "FINTEST2 < 59.0",
+    "risco_alto": "probabilidade >= 0.7",
+    "risco_medio": "0.4 <= probabilidade < 0.7",
+    "risco_baixo": "probabilidade < 0.4",
+    "nota_limiares": "Os limiares de risco (0.70 e 0.40) foram definidos como decisão de design, não otimizados sobre os dados.",
+    "observacao": "A saída é apoio à decisão pedagógica, não decisão automática."
+}
